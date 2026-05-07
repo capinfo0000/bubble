@@ -73,3 +73,9 @@
 - Web標準API（Share、Clipboard、File、IntersectionObserver）
 - AI連携（ChatGPT、Claude API、画像生成系）
 - 決済（Stripe）
+
+## Plugins
+
+| # | Name | Type | Status |
+|---|---|---|---|
+| 001 | [PDF Generator](plugins/001-pdf-generator/) | Server-side Action | v1.0.0 |
