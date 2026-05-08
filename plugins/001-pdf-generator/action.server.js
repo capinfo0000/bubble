@@ -1,8 +1,8 @@
-// PDF Generator (server-side action)
-// Built with jsPDF (https://github.com/parallax/jsPDF) — MIT License.
-// Copyright (c) 2010-2021 James Hall, parallax/jsPDF contributors.
-
 async function(properties, context) {
+    // PDF Generator (server-side action)
+    // Built with jsPDF (https://github.com/parallax/jsPDF) — MIT License.
+    // Copyright (c) 2010-2021 James Hall, parallax/jsPDF contributors.
+
     const { jsPDF } = require('jspdf');
 
     const PAPER_SIZES = ['a4', 'letter', 'legal'];
